@@ -1,0 +1,16 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"svgedit-editbutton-edit": "ڈرائنگ ترمیم کرو",
+	"svgedit-summary-label": "ترمیم خلاصہ",
+	"svgedit-summary-default": "/* svg-edit وچ تبدیلی */",
+	"svgedit-editor-save-close": "محفوظ کرو تے بند کرو",
+	"svgedit-editor-close": "منسوخ کرو",
+	"svgedit-desc": "[http://code.google.com/p/svg-edit/ SVG-Edit] نال SVG ڈرائنگز دی براؤزر وچ ترمیم",
+	"svgedit-edit-tab": "ڈرائنگ ترمیم کرو",
+	"svgedit-edit-tab-tooltip": "تساں ایں SVG ڈرائنگ دی اپݨے براؤزر وچ ترمیم کر سڳدے او",
+	"svgedit-toolbar-insert": "SVG ڈرائنگ"
+}
